@@ -14,7 +14,7 @@ I build with Grok Build, and I built Mesh solo.
 - **Mesh Match:** finds the classmates in your exact lecture and discussion sections and matches you with study partners, with a reason why you'd click.
 - **[Chrome extension](https://chromewebstore.google.com/detail/abmaijjhfedjeiachcbmnceldcpaghge):** a Notify me button inside USC WebReg, one-click import of your classes from WebReg or UCLA Class Planner, RateMyProfessors ratings next to instructors, and badges for time conflicts.
 
-Dozens of students across departments at USC and UCLA use Mesh and love it. We ship updates frequently to bring more features to college life.
+A fast-growing community of students across majors at USC and UCLA relies on Mesh every term, and I ship new features constantly to make college life easier.
 
 ## SixTrack
 
