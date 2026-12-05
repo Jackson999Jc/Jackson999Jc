@@ -1,8 +1,10 @@
 # Jackson Chen
 
-Sophomore at USC Marshall School of Business, focused on entrepreneurship and AI. I build products at JcTech.
+Sophomore at USC Marshall School of Business, focused on entrepreneurship and AI. Founder of Mesh. I build products at JcTech.
 
-I build with Grok Build.
+I build with Grok Build, and I built Mesh solo.
+
+[LinkedIn](https://www.linkedin.com/in/jacksonchen-mesh) · [Mesh on LinkedIn](https://www.linkedin.com/company/144210949/) · Wall Street Journal Future View: ["The Lego Lipstick Effect"](https://www.wsj.com/opinion/santas-got-a-brand-new-labubu-65a31794) (Dec 2026)
 
 ## Mesh
 
