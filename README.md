@@ -1,8 +1,8 @@
 # Jackson Chen
 
-Sophomore at USC Marshall School of Business, focused on entrepreneurship and AI. Founder of Mesh. I build products at JcTech.
+Sophomore at USC Marshall School of Business, focused on entrepreneurship and AI. Founder of Mesh and Bookloom. I build products at JcTech.
 
-I build with Grok Build, and I built Mesh solo.
+I build with Grok Build, and I built Mesh and Bookloom solo.
 
 [LinkedIn](https://www.linkedin.com/in/jacksonchen-mesh) · [Mesh on LinkedIn](https://www.linkedin.com/company/144210949/) · Wall Street Journal Future View: ["The Lego Lipstick Effect"](https://www.wsj.com/opinion/santas-got-a-brand-new-labubu-65a31794) (Dec 2026)
 
@@ -16,6 +16,10 @@ I build with Grok Build, and I built Mesh solo.
 
 A large, fast-growing community of students across majors at USC and UCLA relies on Mesh, and I ship new features constantly to make college life easier.
 
-## SixTrack
+## Bookloom
 
-[sixtrack.app](https://sixtrack.app) — a live GTA 6 tracker with walkthrough, trophies, and collectibles, plus official-source countdowns for upcoming releases.
+[Bookloom](https://bookloom-17t5.onrender.com) is a simple, flat-priced client studio for solo wedding photographers and videographers, currently in beta.
+
+- **One link from inquiry to booking:** public inquiry forms, package and add-on proposals, auto-filled e-sign PDF contracts, and invoice/receipt PDFs in one place.
+- **Availability and client management:** built-in booking calendar with `.ics` export, CSV import/export, and payment tracking.
+- **Bilingual by default:** English and Simplified Chinese support across client pages, contracts, and the studio dashboard.
